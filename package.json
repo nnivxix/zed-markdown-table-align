@@ -1,0 +1,39 @@
+{
+  "name": "zed-markdown-table-align",
+  "version": "0.1.0",
+  "description": "markdownlint custom rule that aligns Markdown tables, with a fix Zed shows as a code action",
+  "type": "module",
+  "main": "table-align.mjs",
+  "exports": "./table-align.mjs",
+  "files": [
+    "table-align.mjs"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint:md": "markdownlint-cli2 README.md"
+  },
+  "keywords": [
+    "markdownlint",
+    "markdownlint-rule",
+    "zed",
+    "markdown",
+    "table",
+    "align"
+  ],
+  "author": "nnivxix",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nnivxix/zed-markdown-table-align.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "markdownlint": ">=0.38.0"
+  },
+  "devDependencies": {
+    "markdownlint": "^0.42.2",
+    "markdownlint-cli2": "^0.25.0"
+  }
+}

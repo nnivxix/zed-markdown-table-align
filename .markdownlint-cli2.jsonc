@@ -1,0 +1,7 @@
+{
+  "customRules": ["./table-align.mjs"],
+  "config": {
+    "MD013": false,
+    "MD060": false
+  }
+}
